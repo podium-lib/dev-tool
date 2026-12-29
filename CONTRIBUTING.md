@@ -45,6 +45,13 @@ The process is similar across browsers. Also note that some changes may require 
 - [Chrome: Reload the extension](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#reload)
 - [Firefox: Testing](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Your_first_WebExtension#testing)
 
+#### Checking the Headers panel in both color schemes
+
+1. Set the browser's preferred color scheme to dark and open the Podium panel.
+2. Check the documentation link, the Request headers heading and the Select preset label against the panel background.
+3. Choose a preset and click Add header. Check the field labels, borders, typed text and the Enabled checkbox.
+4. Switch back to light mode and repeat. The top bar and Save and reload button should keep their contrasting text in both modes.
+
 #### Firefox
 
 - Open [about:debugging](about:debugging#/runtime/this-firefox) and click This Firefox

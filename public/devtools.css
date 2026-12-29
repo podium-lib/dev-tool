@@ -40,6 +40,8 @@
 
 @media (prefers-color-scheme: dark) {
 	:root {
+		color-scheme: dark;
+
 		--color-primary: #d3c1d2;
 		--color-primary-dark: #c2a9c1;
 		--color-primary-darker: #ba9eb8;
@@ -49,6 +51,8 @@
 		--color-primary-lightest: #ffffff;
 
 		--body-bg-color: var(--color-black);
+		--border-color: var(--color-light-grey);
+		--form-label-color: var(--color-light-grey);
 		--text-color: var(--color-white);
 		--text-color-on-primary: var(--color-black);
 
@@ -67,6 +71,7 @@ html {
 		Arial;
 	margin: 0;
 	background-color: var(--body-bg-color);
+	color: var(--text-color);
 }
 
 body {
